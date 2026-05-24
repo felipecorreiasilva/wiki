@@ -1,0 +1,6 @@
+LocalSettings.php
+cache/
+images/thumb/
+images/deleted/
+*.tar.gz
+*.zip
